@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Υδρολόγιο</title>
+<meta name="claude:search" content="Ημερολόγιο ενυδρείου και υπολογιστής dosing για θαλασσινά και γλυκού νερού ενυδρεία. Καταγράφεις μετρήσεις, αλλαγές νερού και δόσεις, βλέπεις γραφήματα και εργασίες, και υπολογίζεις διαλύματα και λίπανση. Εφαρμογή για κινητό με κάτω μπάρα, μπλε για reef και πράσινο για φυτεμένα. Aquarium logbook PWA, Hydrolog.">
+<meta name="description" content="Aquarium logbook and dosing calculator for reef and freshwater tanks — Ημερολόγιο και dosing για ενυδρεία.">
+<meta name="theme-color" content="#FBFDFC">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Υδρολόγιο">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@500;650;750&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <h1 id="brand">Υδρο<span>λόγιο</span></h1>
+    <button class="tank-btn" id="tankBtn" data-act="tank-menu"></button>
+  </div>
+</header>
+<main class="wrap" id="main"></main>
+<nav class="bottomnav" id="bottomNav"></nav>
+<div class="sheet" id="sheet" hidden><div class="sheet-back" data-act="sheet-close"></div><div class="sheet-body" id="sheetBody" role="dialog" aria-modal="true"></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<noscript><p style="padding:20px">Χρειάζεται JavaScript. / JavaScript is required.</p></noscript>
+<script src="gear.js"></script>
+<script src="db.js"></script>
+<script src="ui.js"></script>
+<script src="app.js"></script>
+<script src="life.js"></script>
+</body>
+</html>
